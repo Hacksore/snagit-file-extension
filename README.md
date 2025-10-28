@@ -33,18 +33,18 @@ A `.snagx` is a container. Common items observed in extracted examples and tooli
 ## What metadata is captured
 TechSmith documents that SNAGX preserves capture metadata such as the original capture date and the operating system used for capture — this is commonly found in the JSON metadata inside the archive. Example metadata fields you will typically see in the JSON objects:
 
-- `AppName`
-- `AppVersion`
-- `CalloutText`
-- `CaptureDate`
-- `CaptureType`
-- `LanguageCode`
-- `OcrText`
-- `OperatingSystemVersion`
-- `SitchingWarning`
-- `Version`
-- `WebURL`
-- `WindowName`
+- `AppName`: The name of the application from which the capture was taken (e.g., "Google Chrome").
+- `AppVersion`: The version of the application at the time of the capture.
+- `CalloutText`: Text associated with annotations or callouts in the capture (if any).
+- `CaptureDate`: The date and time when the capture was created.
+- `CaptureType`: The type of capture (e.g., full screen, region, window, etc.).
+- `LanguageCode`: The language/locale setting of the system or application (e.g., "en-US").
+- `OcrText`: Text extracted from the image using Optical Character Recognition (OCR), if applicable.
+- `OperatingSystemVersion`: The version of the operating system on which the capture was taken (e.g., "macOS 26.0.1").
+- `SitchingWarning`: A boolean flag indicating whether there was a warning related to stitching multiple captures together.
+- `Version`: The version of the `.snagx` file format or metadata schema.
+- `WebURL`: The URL of the webpage (if applicable) that was captured.
+- `WindowName`: The name of the window or application window that was captured.
 
 Example:
 
